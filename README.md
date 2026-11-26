@@ -1,6 +1,6 @@
 <h1 align="center">Olá, Eu sou o Eduardo!</h1>
 <h3 align="left">👨🏻‍💻 Estudante de TI focado em desenvolvimento backend.</h3>
-<h3 align="left">🌐 Atualmente estudando TypeScript/Python.</h3>
+<h3 align="left">🌐 Atualmente estudando C#/Python.</h3>
 
 <h1 align="center">📂 Projetos </h1>
 <h3 align="left">👨🏻‍💻 [LearningList](https://github.com/eduardomarshall/LearningList)</h3>
